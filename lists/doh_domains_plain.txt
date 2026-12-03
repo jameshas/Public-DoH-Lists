@@ -17,6 +17,7 @@ ns2.4netguides.org
 dns.52306.org
 family.5ososea.com
 kids.5ososea.com
+8.8.8.8
 8888.google
 dns.a47.me
 doh.aaaab3n.moe
@@ -63,6 +64,7 @@ dns.applewebkit.dev
 applied-privacy.net
 doh.applied-privacy.net
 doh.appliedprivacy.net
+dns.aquilenet.fr
 dns.arapurayil.com
 nsec.arnor.org
 dns.artikel10.org
@@ -107,6 +109,7 @@ free.bravedns.com
 dns.brembeck.cloud
 doh.bt.com
 dns.busold.ws
+imaal.byu.edu
 www.c-dns.com
 dns.caliph.dev
 captnemo.in
@@ -147,7 +150,6 @@ security.cloudflare-dns.com
 frd4wvnobp.cloudflare-gateway.com
 dns.cmrg.net
 dns.redhosting.com.ar
-dns.sktr.com.tr
 commons.host
 dns.comss.one
 dns.east.comss.one
@@ -159,6 +161,7 @@ p1.freedns.controld.com
 p2.freedns.controld.com
 p3.freedns.controld.com
 uncensored.freedns.controld.com
+dns.conversoempire.tech
 doh.cox.net
 dohdot.coxlab.net
 doh.crypto.sx
@@ -268,6 +271,8 @@ dns2.dnscrypt.ca
 dnsdoh.art
 dns-doh.dnsforfamily.com
 dnsforge.de
+clean.dnsforge.de
+hard.dnsforge.de
 dns.dnsguard.pub
 dns.dnshome.de
 doh.dnslify.com
@@ -288,7 +293,9 @@ doh.lv
 doh.pub
 doh.sb
 doh.beauty
+doh.best
 doh.buzz
+doh.haus
 dns.doh.best
 sm2.doh.pub
 doh.domreg.lt
@@ -297,6 +304,7 @@ open.dns.dremaxx.com
 doh.dscloud.me
 agh.dshubham.xyz
 dukun.de
+dyne.org
 dns.easyhns.com
 edgy-dns.com
 dns.ekinao.com
@@ -326,6 +334,7 @@ cluster-0.gac.edu
 cluster-1.gac.edu
 dns.gamban.com
 getdnsapi.net
+github.com
 dns.gnb09.id
 privacydns.go6lab.si
 dns.google.com
@@ -342,7 +351,6 @@ dns.hahnjo.de
 dns.haka.se
 query.hdns.io
 ordns.he.net
-hnsdoh.com
 dns.hostux.net
 doth.huque.com
 opennic.i2pd.xyz
@@ -400,7 +408,6 @@ doh.phdns4.lonet.org
 doh.phdns5.lonet.org
 dns.luma-medien.com
 orau.lz0724.com
-addns1.m-it.ro
 mailkyb.co
 dns.marasov.id
 dns.marbledfennec.net
@@ -409,7 +416,6 @@ dns.mateo.ovh
 adguard.meddy94.de
 dns.meeo.win
 snoke.meganerd.nl
-dns.mh4ckt3mh4ckt1c4s.xyz
 doh.mmmalia.com
 dns.mni.li
 ps1.modr.club
@@ -438,9 +444,6 @@ gb-lon-w-p-2.nashkan.net
 ro-buc-w-p-1.nashkan.net
 sg-w-p-1.nashkan.net
 us-chi-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 dns.ndo.dev
 dns.neeb.it
@@ -549,6 +552,7 @@ regiopolis.cloud
 dnspub.restena.lu
 kaitain.restena.lu
 dns.retakecs.com
+rethinkdns.com
 basic.rethinkdns.com
 max.rethinkdns.com
 sky.rethinkdns.com
@@ -618,13 +622,13 @@ deic-ore.anycast.uncensoreddns.org
 kracon.anycast.uncensoreddns.org
 rgnet-iad.anycast.uncensoreddns.org
 unicast.uncensoreddns.org
+xyz01-srv.unrulycitizen.com
 resolver.unstoppable.io
 dns.unx.io
 dns.uplenk.com
 dns.koala.us.to
 adfree.usableprivacy.net
 v.recipes
-v0dka.ru
 dns.vaioswolke.xyz
 dns.w3ctag.org
 darkness.is.my.waifu.cz
