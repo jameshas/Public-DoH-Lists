@@ -11,14 +11,14 @@ The Python script is scheduled to run via Github Actions every second day at mid
 <!-- start_run-stats -->
 **Last run output**
 ```
-Ran at: 2026-12-03 22:22:11.674504 UTC
-Unique domains: 649
+Ran at: 2026-12-05 04:47:27.687302 UTC
+Unique domains: 653
   - From file: 494 unique (494 found)
-  - From Curl wiki: 136 unique (254 found)
-  - From AdGuard wiki: 19 unique (94 found)
-Unique IPs: 635
-  - 125 domains failed to resolve
-  - Resolved local to Virginia, US
+  - From Curl wiki: 142 unique (262 found)
+  - From AdGuard wiki: 17 unique (94 found)
+Unique IPs: 638
+  - 124 domains failed to resolve
+  - Resolved local to Iowa, US
 ```
 <!-- end_run-stats -->
 

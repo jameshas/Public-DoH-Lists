@@ -84,6 +84,7 @@ antivirus.bebasid.com
 dns.bebasid.com
 internetsehat.bebasid.com
 dns.belnet.be
+dns.bezmezhau.com
 ns3.bit-trail.nl
 dns.bitdefender.net
 dns.bitservices.io
@@ -162,6 +163,8 @@ p2.freedns.controld.com
 p3.freedns.controld.com
 uncensored.freedns.controld.com
 dns.conversoempire.tech
+dns.cooldns.one
+us.dns.cooldns.one
 doh.cox.net
 dohdot.coxlab.net
 doh.crypto.sx
@@ -604,6 +607,7 @@ doh.sz-dns.com
 dns.t53.de
 dns1.techniverse.net
 dns.telekom.de
+dns.theazizi.ir
 dns.therifleman.name
 doh.tiar.app
 jp.tiar.app
