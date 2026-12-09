@@ -442,11 +442,9 @@ dns.nas-server.ru
 ae-fuj-w-p-1.nashkan.net
 ae-fuj-w-p-2.nashkan.net
 ae-fuj-w-p-3.nashkan.net
-au-syd-w-f-1.nashkan.net
 gb-lon-w-p-2.nashkan.net
 ro-buc-w-p-1.nashkan.net
 sg-w-p-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 dns.ndo.dev
 dns.neeb.it
