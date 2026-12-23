@@ -1186,6 +1186,7 @@ doh.powerdns.org
 angry.pp.ua
 dns.korzhyk.pp.ua
 lindung.pp.ua
+doh.opzmdns.pp.ua
 pad3w.pp.ua
 virga.pp.ua
 zxcvb.pp.ua
