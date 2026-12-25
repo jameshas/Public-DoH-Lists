@@ -1191,7 +1191,6 @@ pad3w.pp.ua
 virga.pp.ua
 zxcvb.pp.ua
 adguard.ppppparas.top
-dns.practicallyunhackable.com
 las-vegas.privacy-dns.pw
 luxembourg.privacy-dns.pw
 romania.privacy-dns.pw
